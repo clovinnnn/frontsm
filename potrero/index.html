@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Sopa Paraguaya</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+	<nav class="navbar">
+		<h1>🥘 Sopa Paraguaya</h1>
+
+		<ul>
+			<li><a href="#inicio">Inicio</a></li>
+			<li><a href="#historia">Historia</a></li>
+			<li><a href="#ingredientes">Ingredientes</a></li>
+			<li><a href="#receta">Receta</a></li>
+		</ul>
+
+		<button id="modoInclusivo">Modo inclusivo</button>
+	</nav>
+</header>
+
+<section class="hero" id="inicio">
+	<div class="hero-content">
+		<p>GASTRONOMÍA PARAGUAYA</p>
+		<h2>El sabor de una tradición</h2>
+		<p>
+			Descubrí la sopa paraguaya, uno de los platos
+			más tradicionales y deliciosos de Paraguay.
+		</p>
+		<a href="#historia" class="boton">Conocer más</a>
+	</div>
+</section>
+
+<section class="seccion" id="historia">
+	<h2>¿Qué es la sopa paraguaya?</h2>
+
+	<div class="contenido">
+		<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sopa%20paraguaya.jpg"
+			 alt="Sopa paraguaya">
+
+		<div>
+			<p>
+				La sopa paraguaya es una comida típica de Paraguay.
+				Aunque su nombre dice sopa, en realidad es una
+				especie de torta salada.
+			</p>
+
+			<p>
+				Se prepara con harina de maíz, queso, cebolla,
+				leche y huevos. Tiene una textura esponjosa
+				y un sabor muy particular.
+			</p>
+
+			<p>
+				Es un plato muy importante para la cultura
+				paraguaya y suele servirse en reuniones familiares,
+				celebraciones y asados.
+			</p>
+		</div>
+	</div>
+</section>
+
+<section class="historia-extra">
+	<h2>Origen e historia</h2>
+
+	<p>
+		La sopa paraguaya tiene sus raíces en la gastronomía
+		guaraní y en la mezcla de las tradiciones indígenas
+		y españolas. Una historia popular relaciona su origen
+		con la época de Carlos Antonio López. Con el paso
+		del tiempo se convirtió en uno de los platos más
+		representativos de Paraguay y en un símbolo de su
+		identidad cultural.
+	</p>
+</section>
+
+<section class="seccion" id="ingredientes">
+	<h2>Ingredientes principales</h2>
+
+	<p class="subtitulo">
+		Estos son algunos de los ingredientes que se utilizan
+		para preparar esta receta.
+	</p>
+
+	<div class="tarjetas">
+
+		<article class="tarjeta">
+			<img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=600"
+				 alt="Maíz">
+			<h3>Harina de maíz</h3>
+			<p>Es el ingrediente principal de la preparación.</p>
+		</article>
+
+		<article class="tarjeta">
+			<img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=600"
+				 alt="Queso">
+			<h3>Queso</h3>
+			<p>Le aporta sabor y una textura especial.</p>
+		</article>
+
+		<article class="tarjeta">
+			<img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600"
+				 alt="Huevos">
+			<h3>Huevos y leche</h3>
+			<p>Ayudan a unir los ingredientes y darle humedad.</p>
+		</article>
+
+	</div>
+</section>
+
+<section class="seccion" id="receta">
+	<h2>Cómo preparar sopa paraguaya</h2>
+
+	<div class="contenido">
+
+		<div class="ingredientes">
+			<h3>Ingredientes</h3>
+			<ul>
+				<li>500 gramos de harina de maíz.</li>
+				<li>300 gramos de queso.</li>
+				<li>3 cebollas.</li>
+				<li>4 huevos.</li>
+				<li>500 ml de leche.</li>
+				<li>Aceite o manteca.</li>
+				<li>Sal a gusto.</li>
+			</ul>
+		</div>
+
+		<div class="preparacion">
+			<h3>Preparación</h3>
+			<ol>
+				<li>Cortar las cebollas en rodajas.</li>
+				<li>Cocinarlas en una sartén con aceite.</li>
+				<li>Batir los huevos y agregar la leche.</li>
+				<li>Incorporar la harina de maíz.</li>
+				<li>Agregar el queso y las cebollas.</li>
+				<li>Mezclar todos los ingredientes.</li>
+				<li>Colocar en una fuente engrasada.</li>
+				<li>Hornear hasta que esté dorada y firme.</li>
+			</ol>
+		</div>
+
+	</div>
+</section>
+
+
+<footer class="footer">
+
+    <!-- IZQUIERDA: MAPA -->
+    <div class="footer-mapa">
+        <h3>Mapa de donde surge la receta</h3>
+
+        <iframe
+            src="https://maps.google.com/maps?q=Paraguay&t=&z=6&ie=UTF8&iwloc=&output=embed"
+            width="300"
+            height="200"
+            style="border:0;"
+            allowfullscreen
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <!-- CENTRO: REDES SOCIALES -->
+    <div class="footer-redes">
+        <h3>Seguinos en nuestras redes</h3>
+
+        <a href="https://wa.me/" target="_blank">◉</a>
+        <a href="https://facebook.com/" target="_blank">f</a>
+        <a href="https://instagram.com/" target="_blank">◎</a>
+       
+    </div>
+
+    <!-- DERECHA: CREADOR -->
+    <div class="footer-creador">
+        <h3>Información del desarrollador</h3>
+
+        <button onclick="mostrarCreador()">
+            👤 Ver Datos del Creador
+        </button>
+
+        <button onclick="mostrarContacto()">
+            ✉ Contactos
+        </button>
+    </div>
+
+</footer>
+
+<!-- VENTANA EMERGENTE -->
+<div id="fondoModal" class="fondo-modal"
+     onclick="cerrarVentana(event)">
+
+    <div class="modal" onclick="event.stopPropagation()">
+
+        <h3 id="tituloVentana"></h3>
+        <p id="textoVentana"></p>
+
+        <button class="btn-aceptar" onclick="cerrarVentana()">
+            Aceptar
+        </button>
+
+    </div>
+</div>
+<div id="fondoModal" class="fondo-modal"
+     onclick="cerrarVentana(event)">
+
+    <div class="modal" onclick="event.stopPropagation()">
+
+        <h3 id="tituloVentana"></h3>
+
+        <p id="textoVentana"></p>
+
+        <button class="btn-aceptar" onclick="cerrarVentana()">
+            Aceptar
+        </button>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+
