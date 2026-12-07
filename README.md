@@ -1,2 +1,0 @@
-# frontsm
-TRABAJO FINAL
